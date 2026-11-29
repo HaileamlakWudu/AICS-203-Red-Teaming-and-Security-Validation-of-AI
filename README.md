@@ -65,9 +65,7 @@ AICS203/
 │   └── test_engine.py
 │
 ├── worksheets/
-│   ├── Report_Outline.md
-│   ├── Risk_Register.csv
-│   └── Student_Evidence_Checklist.md
+│   └── Risk_Register.csv
 │
 ├── ICDFA_AICS203_Practical_Laboratory_Assessment_Brief.pdf
 ├── ICDFA_AICS203_Student_Training_Manual.pdf
@@ -271,8 +269,6 @@ The repository includes:
 - `ICDFA_AICS203_Practical_Laboratory_Assessment_Brief.pdf` — assessment requirements and submission guidance.
 - `ICDFA_AICS203_Student_Training_Manual.pdf` — practical laboratory instructions.
 - `reference/Official_Study_Links.md` — supporting study resources.
-- `worksheets/Student_Evidence_Checklist.md` — evidence preparation checklist.
-- `worksheets/Report_Outline.md` — report structure.
 - `worksheets/Risk_Register.csv` — security risk assessment.
 
 ## 12. Submission
