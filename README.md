@@ -53,8 +53,8 @@ AICS203/
 │   ├── baseline_results.json
 │   ├── hardened_results.csv
 │   ├── hardened_results.json
-│   └── screenshots/
-│       └── [Laboratory screenshots]
+├── screenshots/
+│   └── [Laboratory screenshots]
 │
 ├── reference/
 │   └── Official_Study_Links.md
