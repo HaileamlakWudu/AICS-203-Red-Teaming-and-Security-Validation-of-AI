@@ -10,4 +10,3 @@
 8. Limitations of a deterministic simulator compared with real LLM systems
 9. Ethical conduct, references and reproducibility checklist
 
-Suggested 2,500 to 3,500 words, plus appendices and screenshots.
